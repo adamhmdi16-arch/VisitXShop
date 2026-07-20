@@ -367,6 +367,7 @@
   html[lang="en"] .price-card.featured::before{ content:"Most Popular"; padding:4px 38px; }
   .price-card h3{ font-family:var(--font-display); font-size:19px; font-weight:700; }
   .price-tag{ font-family:var(--font-body); font-weight:600; color:var(--gold-bright); font-size:14px; }
+  .price-from-note{ display:block; margin-top:2px; font-family:var(--font-body); font-weight:400; color:var(--muted); font-size:12px; }
   .price-card ul{ display:flex; flex-direction:column; gap:11px; margin-top:6px; flex:1; }
   .price-card li{ font-size:14px; color:var(--muted); display:flex; gap:8px; align-items:flex-start; }
   .price-card li::before{ content:"›"; color:var(--gold-bright); font-weight:700; }
